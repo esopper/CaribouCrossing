@@ -1,0 +1,30 @@
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Gradle ----
+.gradle/
+**/build/
+
+# ---- IntelliJ / IDEA ----
+.idea/
+*.iml
+
+# ---- Eclipse ----
+.project
+.classpath
+.settings/
+
+# ---- Android / LibGDX ----
+local.properties
+**/bin/
+**/gen/
+
+# ---- Logs ----
+*.log
+
+# ---- Release artifacts ----
+*.apk
+
+# Ignore embedded WAR libs
+html/war/WEB-INF/lib/*.jar

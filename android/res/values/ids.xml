@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_id">57993682680</string>
+    <string name="leaderboard_id">CgkI-L3FhdgBEAIQAA</string>
+    <string name="achievement_speedy">CgkI-L3FhdgBEAIQAQ</string>
+ 	<string name="achievement_rainbow">CgkI-L3FhdgBEAIQBA</string>
+  	<string name="achievement_slowpoke">CgkI-L3FhdgBEAIQBQ</string>
+  	<string name="achievement_endurance">CgkI-L3FhdgBEAIQBg</string>
+  	<string name="achievement_amateur">CgkI-L3FhdgBEAIQBw</string>
+  	<string name="achievement_pro">CgkI-L3FhdgBEAIQCQ</string>
+  	<string name="achievement_veteran">CgkI-L3FhdgBEAIQCA</string>
+</resources>
