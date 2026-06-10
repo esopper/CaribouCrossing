@@ -9,6 +9,7 @@ sourceSets.test.java.srcDirs = [ "test/" ]
 dependencies {
     // Lightweight unit tests for pure-logic components (no backend required)
     testCompile 'junit:junit:4.12'
+    implementation "org.mini2Dx:universal-tween-engine:6.3.3"
 }
 
 

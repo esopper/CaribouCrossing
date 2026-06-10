@@ -492,24 +492,24 @@ public class GameRenderer {
 	}
 	
 	public void drawVehicleHitBoxes() {
-		drawVehicleHitBox(l1v1);
-		drawVehicleHitBox(l1v2);
-		drawVehicleHitBox(l1v3);
-		drawVehicleHitBox(l2v1);
-		drawVehicleHitBox(l2v2);
-		drawVehicleHitBox(l2v3);
-		drawVehicleHitBox(l3v1);
-		drawVehicleHitBox(l3v2);
-		drawVehicleHitBox(l3v3);
-		drawVehicleHitBox(l4v1);
-		drawVehicleHitBox(l4v2);
-		drawVehicleHitBox(l4v3);
-		drawVehicleHitBox(l5v1);
-		drawVehicleHitBox(l5v2);
-		drawVehicleHitBox(l5v3);
-		drawVehicleHitBox(l6v1);
-		drawVehicleHitBox(l6v2);
-		drawVehicleHitBox(l6v3);
+//		drawVehicleHitBox(l1v1);
+//		drawVehicleHitBox(l1v2);
+//		drawVehicleHitBox(l1v3);
+//		drawVehicleHitBox(l2v1);
+//		drawVehicleHitBox(l2v2);
+//		drawVehicleHitBox(l2v3);
+//		drawVehicleHitBox(l3v1);
+//		drawVehicleHitBox(l3v2);
+//		drawVehicleHitBox(l3v3);
+//		drawVehicleHitBox(l4v1);
+//		drawVehicleHitBox(l4v2);
+//		drawVehicleHitBox(l4v3);
+//		drawVehicleHitBox(l5v1);
+//		drawVehicleHitBox(l5v2);
+//		drawVehicleHitBox(l5v3);
+//		drawVehicleHitBox(l6v1);
+//		drawVehicleHitBox(l6v2);
+//		drawVehicleHitBox(l6v3);
 	}
 	
 	public void drawVehicleHitBox(Vehicle vehicle) {
